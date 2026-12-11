@@ -1,0 +1,37 @@
+{
+    "name": "UForce.FpvFlight.Samples.BasicSetup.Editor",
+    "rootNamespace": "UForce.FpvFlight.Samples.Editor",
+    "references": [
+        "UForce.FpvFlight",
+        "UForce.FpvFlight.RadioInput",
+        "UForce.FpvFlight.Samples.BasicSetup",
+        "UForce.FpvFlight.Video",
+        "UForce.FpvFlight.Osd",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "17.0.0",
+            "define": "UFORCE_FPV_URP"
+        },
+        {
+            "name": "com.unity.ugui",
+            "expression": "2.0.0",
+            "define": "UFORCE_FPV_UGUI"
+        }
+    ],
+    "noEngineReferences": false
+}
